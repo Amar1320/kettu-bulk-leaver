@@ -1,0 +1,15 @@
+{
+  "name": "Bulk Server Leaver",
+  "description": "Type /bulkserverleaving to pick servers (or random ones) and leave them all automatically, with before/after counts and ban-safety limits.",
+  "authors": [
+    {
+      "name": "Kettu plugin",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_leave_server"
+  },
+  "hash": "f17989859cba62ffbd00f338e20b7ec61eca13c20e3e3b36b2bef1e83768b4a0"
+}
